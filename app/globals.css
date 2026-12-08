@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Source+Sans+3:wght@400;700&display=swap');
+
+body {
+  background: #f7f7f7;
+  color: #202923;
+  font-family: "Source Sans 3", system-ui, sans-serif;
+}

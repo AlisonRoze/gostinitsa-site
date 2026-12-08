@@ -1,2 +1,17 @@
-# gostinitsa-site
-Сайт турниров и матчей на Next.js + TypeScript + Tailwind по макету Figma
+# Гостиница — сайт турниров
+
+Next.js + TypeScript + Tailwind CSS стартер по макету Figma.
+
+## Запуск
+
+```bash
+npm install
+npm run dev
+```
+
+Страницы:
+- `/` — Главная
+- `/login` — Вход
+- `/tournaments` — Турниры
+
+Цвета и структура взяты из макета. Изображения пока заглушки — замените на реальные ассеты из Figma.
